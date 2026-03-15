@@ -58,4 +58,5 @@ The assignment shows a `POST` example, but this implementation uses a URL-based 
 
 ## Author
 
-Uchi Chinyama
+Taizya Nakapende
+
